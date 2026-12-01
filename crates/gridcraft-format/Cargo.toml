@@ -1,5 +1,5 @@
 [package]
-name = "craft-gridcraft-format"
+name = "craft-mozaffcells-format"
 description = "GridCraft's native JSON workbook file: its extensions, reader and pretty writer"
 version.workspace = true
 edition.workspace = true

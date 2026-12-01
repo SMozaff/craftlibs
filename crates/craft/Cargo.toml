@@ -166,7 +166,7 @@ craft-ber = { workspace = true, optional = true }
 craft-control-protocol = { workspace = true, optional = true }
 craft-deckcraft-format = { workspace = true, optional = true }
 craft-fcproj-format = { workspace = true, optional = true }
-craft-gridcraft-format = { workspace = true, optional = true }
+craft-mozaffcells-format = { workspace = true, optional = true }
 craft-gzip = { workspace = true, optional = true }
 craft-http-url = { workspace = true, optional = true }
 craft-image-codecs = { workspace = true, optional = true }
@@ -535,7 +535,7 @@ gpu-wgpu-native-gles = ["gpu-wgpu", "craft-gpu-wgpu/native-gles"]
 gpu-wgpu-native-metal = ["gpu-wgpu", "craft-gpu-wgpu/native-metal"]
 gpu-wgpu-native-vulkan = ["gpu-wgpu", "craft-gpu-wgpu/native-vulkan"]
 
-gridcraft-format = ["dep:craft-gridcraft-format"]
+gridcraft-format = ["dep:craft-mozaffcells-format"]
 
 gzip = ["dep:craft-gzip"]
 
