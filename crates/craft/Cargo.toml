@@ -557,7 +557,7 @@ gpu-wgpu-native-vulkan = ["gpu-wgpu", "craft-gpu-wgpu/native-vulkan"]
 
 gpu-yuv = ["dep:craft-gpu-yuv"]
 
-gridcraft-format = ["dep:craft-mozaffcells-format"]
+mozaffcells-format = ["dep:craft-mozaffcells-format"]
 
 gzip = ["dep:craft-gzip"]
 

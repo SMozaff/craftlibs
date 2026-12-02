@@ -33,8 +33,8 @@ pub const SOUNDCRAFT: App = App::new("soundcraft", "SoundCraft", "Recording, edi
 pub const DECKCRAFT: App = App::new("deckcraft", "DeckCraft", "Presentations and slide shows", "storytold/deckcraft");
 /// CADCraft, the computer-aided design app.
 pub const CADCRAFT: App = App::new("cadcraft", "CADCraft", "Computer-aided design and drafting", "storytold/cadcraft");
-/// GridCraft, the spreadsheet app.
-pub const GRIDCRAFT: App = App::new("gridcraft", "GridCraft", "Spreadsheets and data", "storytold/gridcraft");
+/// MozaffCells, the spreadsheet app.
+pub const MOZAFFCELLS: App = App::new("mozaffcells", "MozaffCells", "Spreadsheets and data", "SMozaff/MozaffCells");
 
 /// ArtCraft Launcher, described like a Craft App so it updates itself with the same machinery
 /// (asset names `artcraft-launcher-<ver>-…`, bundle id `ai.storyteller.artcraft-launcher`,
@@ -55,7 +55,7 @@ pub const SUITE: [App; 13] = [
     SOUNDCRAFT,
     DECKCRAFT,
     CADCRAFT,
-    GRIDCRAFT,
+    MOZAFFCELLS,
 ];
 
 /// The suite's app with this id.

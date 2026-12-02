@@ -171,8 +171,8 @@ pub use craft_gpu_providers as gpu_providers;
 pub use craft_gpu_wgpu as gpu_wgpu;
 #[cfg(feature = "gpu-yuv")]
 pub use craft_gpu_yuv as gpu_yuv;
-#[cfg(feature = "gridcraft-format")]
-pub use craft_gridcraft_format as gridcraft_format;
+#[cfg(feature = "mozaffcells-format")]
+pub use craft_mozaffcells_format as mozaffcells_format;
 #[cfg(feature = "gzip")]
 pub use craft_gzip as gzip;
 #[cfg(feature = "har")]
