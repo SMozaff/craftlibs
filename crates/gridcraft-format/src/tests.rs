@@ -70,11 +70,11 @@ fn what_is_not_a_workbook_says_so() {
     for bad in [&b""[..], b"{", b"[]", b"{\"sheets\": 7, \"active\": 0}", b"\xff\xfe"] {
         let err = read::<Book>(bad).unwrap_err();
         assert!(matches!(err, Error::Read(_)));
-        assert!(err.to_string().starts_with("not a GridCraft JSON workbook: "), "{err}");
+        assert!(err.to_string().starts_with("not a MozaffCells JSON workbook: "), "{err}");
     }
     assert_eq!(
         read::<Book>(b"{\"sheets\": 7}").unwrap_err().to_string(),
-        "not a GridCraft JSON workbook: invalid type: integer `7`, expected a sequence at line 1 column 12"
+        "not a MozaffCells JSON workbook: invalid type: integer `7`, expected a sequence at line 1 column 12"
     );
 }
 
