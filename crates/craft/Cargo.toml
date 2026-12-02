@@ -535,7 +535,7 @@ gpu-wgpu-native-gles = ["gpu-wgpu", "craft-gpu-wgpu/native-gles"]
 gpu-wgpu-native-metal = ["gpu-wgpu", "craft-gpu-wgpu/native-metal"]
 gpu-wgpu-native-vulkan = ["gpu-wgpu", "craft-gpu-wgpu/native-vulkan"]
 
-gridcraft-format = ["dep:craft-mozaffcells-format"]
+mozaffcells-format = ["dep:craft-mozaffcells-format"]
 
 gzip = ["dep:craft-gzip"]
 

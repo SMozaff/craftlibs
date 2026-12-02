@@ -28,7 +28,7 @@ pub fn meta(app: &App) -> (&'static str, Option<&'static str>) {
         "effectcraft" => ("AudioVideo;Video;Graphics;2DGraphics;", None),
         "wordcraft" => ("Office;WordProcessor;", None),
         "deckcraft" => ("Office;Presentation;", None),
-        "gridcraft" => ("Office;Spreadsheet;", None),
+        "mozaffcells" => ("Office;Spreadsheet;", None),
         "cadcraft" => ("Graphics;Engineering;VectorGraphics;", None),
         "soundcraft" => ("AudioVideo;Audio;Midi;Mixer;Sequencer;Recorder;", None),
         "figcraft" => ("Graphics;2DGraphics;VectorGraphics;X-Design;", Some("figcraft")),
